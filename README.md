@@ -1,6 +1,6 @@
 # DEMS Landingpage
 
-[Website](https://vibegenzero.github.io/DEMS-Landingpage/) · [DEMS](https://github.com/VibeGenZero/DEMS) · [Plugin skill](skills/dems-plugin/SKILL.md)
+[Website](https://dems.mori-takahashi.de/) · [DEMS](https://github.com/VibeGenZero/DEMS) · [Plugin skill](skills/dems-plugin/SKILL.md)
 
 Static German landing page for DEMS. GitHub Pages serves `docs/` from `main`. All runtime assets are local. No build, external requests on page load or runtime dependencies.
 
