@@ -1,0 +1,4 @@
+interface:
+  display_name: "DEMS Plugin"
+  short_description: "Plugins für DEMS entwickeln, prüfen und paketieren"
+  default_prompt: "Erstelle mit $dems-plugin ein Plugin für eine Teamliste und teste es im lokalen DEMS."

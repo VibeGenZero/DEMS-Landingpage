@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9e9ff">
+  <meta name="description" content="Plane Discord-Events in DEMS mit Terminabstimmungen, Rollen und Wartelisten. Selbst hosten, Plugins entdecken und im Plugin-Studio eigene Erweiterungen entwickeln.">
+  <title>DEMS – Dein Event-Management-System für Discord</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="start">
+<dialog id="intro" aria-label="VibeGenZero-Intro">
+  <video muted playsinline preload="none" src="assets/vibegenzero.mp4" aria-label="Das Logo von VibeGenZero entsteht aus weißen Linien."></video>
+  <button type="button">Überspringen <i class="bi right" aria-hidden="true"></i></button>
+</dialog>
+<main>
+  <div class="sky">
+    <header class="wrap">
+      <a href="#start"><img class="brand" src="assets/brand.png" alt="VibeGenZero" width="520" height="100"></a>
+      <button class="menu" aria-label="Menü" aria-expanded="false" aria-controls="nav"><i class="bi list" aria-hidden="true"></i></button>
+      <nav id="nav" aria-label="Hauptnavigation">
+        <a href="#funktionen">Funktionen</a><a href="#plugins">Plugins</a><a href="#studio">Plugin-IDE</a><a href="#doku">Doku</a>
+      </nav>
+      <a class="pill github" href="https://github.com/VibeGenZero/DEMS"><i class="bi git" aria-hidden="true"></i> GitHub <i class="bi up" aria-hidden="true"></i></a>
+    </header>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="copy">
+        <h1 id="title">DEMS</h1>
+        <p>Dein Event-Management-System<br>für Discord-Communities.</p>
+        <div class="actions">
+          <a class="pill primary" href="#hosting">Selbst hosten <i class="bi downRight" aria-hidden="true"></i></a>
+          <a class="pill outline" href="#einblicke">DEMS ansehen <i class="bi down" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="art"><img src="assets/calendar.webp" fetchpriority="high" alt="" width="1280" height="1254"></div>
+      <a class="hanger" href="https://github.com/VibeGenZero/DEMS/blob/main/LICENSE"><i class="bi globe" aria-hidden="true"></i><span>Kostenlos &amp;<br>Open Source</span></a>
+    </section>
+  </div>
+  <section class="features wrap" id="funktionen" aria-label="Die wichtigsten Funktionen">
+    <article><i class="bi calendar" aria-hidden="true"></i><h2>Events planen</h2><p>Stimmt über Termine ab und erstellt aus dem Ergebnis ein Event mit eigenem Anmeldeformular.</p></article>
+    <article><i class="bi people" aria-hidden="true"></i><h2>Plätze vergeben</h2><p>Verteile Plätze nach Rollen. Wird einer frei, bekommt die nächste Person auf der Warteliste eine DM.</p></article>
+    <article><i class="bi discord" aria-hidden="true"></i><h2>Direkt in Discord</h2><p>Der Bot kündigt Events an, nimmt Anmeldungen per Button entgegen und erinnert vor dem Start.</p></article>
+  </section>
+  <section id="einblicke" class="wrap block tour">
+    <h2>So sieht DEMS aus.</h2>
+    <div class="switch" aria-label="Ansicht auswählen" role="group">
+      <button aria-pressed="true" data-image="assets/events.webp" data-caption="In der Übersicht siehst du laufende Events, freie Plätze und deinen Anmeldestatus.">Übersicht</button>
+      <button aria-pressed="false" data-image="assets/polls.webp" data-caption="Stimme für jeden Termin mit „Bin dabei“, „Vielleicht“ oder „Kann nicht“ ab.">Terminfindung</button>
+      <button aria-pressed="false" data-image="assets/editor.webp" data-caption="Prüfe beim Schreiben, wie dein Event auf der Website und in Discord erscheint.">Event-Editor</button>
+      <button aria-pressed="false" data-image="assets/raid.webp" data-caption="Wähle deine Rolle und sieh, wer bereits dabei ist oder auf einen Platz wartet.">Rollen &amp; Warteliste</button>
+    </div>
+    <figure>
+      <button class="zoom" aria-label="DEMS-Ansicht vergrößern"><img src="assets/events.webp" width="1360" height="850" loading="lazy" alt="DEMS – Übersicht"><i class="bi expand" aria-hidden="true"></i></button>
+      <figcaption aria-live="polite">In der Übersicht siehst du laufende Events, freie Plätze und deinen Anmeldestatus.</figcaption>
+    </figure>
+  </section>
+  <section id="plugins" class="tint">
+    <div class="wrap split block">
+      <div>
+        <h2>Plugins für deinen Server.</h2>
+        <p>Aktiviere unter <strong>Admin › System › Plugins</strong> die Erweiterungen, die deine Community braucht.</p>
+        <details open><summary>Event einreichen</summary><p>Mitglieder schlagen Events vor. Dein Team prüft die Ideen und kann sie als Entwurf übernehmen.</p></details>
+        <details><summary>Design anpassen</summary><p>Wähle Farben, Schrift und Ecken für deine Community oder hinterlege eigenes CSS.</p></details>
+        <details><summary>Badges</summary><p>Vergib Abzeichen von Hand oder automatisch und verknüpfe sie mit einer Discord-Rolle.</p></details>
+        <details><summary>Event-Feedback</summary><p>Nach dem Event können Teilnehmende mit einem bis fünf Sternen bewerten, wie es ihnen gefallen hat.</p></details>
+      </div>
+      <button class="zoom" aria-label="Plugin vergrößern"><img src="assets/plugin.webp" alt="Mit dem Plugin Event einreichen einen Vorschlag erstellen" width="1360" height="850" loading="lazy"><i class="bi expand" aria-hidden="true"></i></button>
+    </div>
+  </section>
+  <section class="night" id="studio">
+    <div class="wrap block">
+      <div class="row"><h2>Plugin-Studio</h2><a class="pill light" href="#skill">Skill installieren <i class="bi downRight" aria-hidden="true"></i></a></div>
+      <p class="lead">Die lokale IDE für DEMS läuft im Browser. Schreibe Code im Monaco-Editor, teste Hooks mit Beispieldaten und sieh in der Live-Vorschau, was sich ändert. Das Debug-Panel zeigt auch simulierte Discord-Nachrichten.</p>
+      <button class="zoom" aria-label="Plugin-Studio vergrößern"><img src="assets/studio.webp" alt="Plugin-Studio mit Dateibaum, Editor, optionalem KI-Assistenten, Vorschau und Debug-Panel" width="1550" height="960" loading="lazy"><i class="bi expand" aria-hidden="true"></i></button>
+      <div class="split dev" id="doku">
+        <div>
+          <h2>Dein erstes Plugin</h2>
+          <p>Mit Git und Node.js ab Version 22 startest du das Studio lokal. Öffne den Startlink aus dem Terminal und wähle „Neues Plugin“.</p>
+          <pre><code>git clone https://github.com/VibeGenZero/DEMS.git
+cd DEMS
+npm ci
+npm run plugin:studio</code></pre>
+          <p>Lege in <code>plugin.json</code> die Rechte fest. Über <code>register(ctx)</code> bindest du Serverlogik ein, über <code>register(ui)</code> die Oberfläche. Speichere die Dateien und nutze „Prüfen“ und „Bauen“ für dein <code>.dems</code>-Paket.</p>
+          <p>Installiere nur Pakete aus vertrauenswürdigen Quellen. Plugins laufen mit den Rechten des DEMS-Prozesses.</p>
+        </div>
+        <div class="links">
+          <h3>Entwicklerdoku</h3>
+          <a href="https://github.com/VibeGenZero/DEMS/blob/main/docs/wiki/howto/write-plugin.md">Anleitung &amp; Paketinstallation</a>
+          <a href="https://github.com/VibeGenZero/DEMS/blob/main/docs/wiki/concepts/plugin-sdk.md">Plugin-SDK &amp; Hooks</a>
+          <a href="https://github.com/VibeGenZero/DEMS/blob/main/docs/wiki/howto/plugin-studio.md">Studio &amp; Debugging</a>
+          <a href="https://github.com/VibeGenZero/DEMS/tree/main/plugins/event-submissions">Beispielcode „Event einreichen“</a>
+          <a href="https://github.com/VibeGenZero/DEMS/blob/main/docs/wiki/index.md">Gesamtes DEMS-Wiki</a>
+        </div>
+      </div>
+      <section id="skill">
+        <h2>Plugin-Skill für Codex</h2>
+        <p>Der Skill hilft dir beim Entwickeln, Prüfen und Verpacken eigener DEMS-Plugins. Führe diesen Befehl im Projektordner aus und wähle die Projektinstallation. Starte danach eine neue Codex-Sitzung.</p>
+        <pre><code id="command">npx skills@1.11.0 add VibeGenZero/DEMS-Landingpage --skill dems-plugin -a codex</code></pre>
+        <div class="actions">
+          <button class="pill light" id="copy"><i class="bi clone" aria-hidden="true"></i><span aria-live="polite">Befehl kopieren</span></button>
+          <a class="pill outline" href="dems-plugin.zip" download>Skill als ZIP <i class="bi download" aria-hidden="true"></i></a>
+          <a href="https://github.com/VibeGenZero/DEMS-Landingpage/blob/main/skills/dems-plugin/SKILL.md">Skill lesen</a>
+        </div>
+        <p>Probiere es aus mit „Erstelle mit <code>$dems-plugin</code> ein Plugin für eine Teamliste und teste es im lokalen DEMS.“</p>
+      </section>
+    </div>
+  </section>
+  <section id="hosting" class="wrap block split">
+    <h2>DEMS selbst hosten.</h2>
+    <div><p>Du brauchst Docker mit Compose, eine Domain mit HTTPS und eine Discord-Anwendung. Der Einrichtungsassistent hilft dir, den Bot einzuladen und die Admin-Rolle festzulegen.</p>
+    <a class="pill primary" href="https://github.com/VibeGenZero/DEMS#installieren">Zur Installation <i class="bi up" aria-hidden="true"></i></a></div>
+  </section>
+</main>
+<footer class="wrap">
+  <div class="row"><a href="#start"><img class="brand" src="assets/brand.png" alt="VibeGenZero – nach oben" width="520" height="100"></a>
+    <button id="replay"><i class="bi play" aria-hidden="true"></i> Intro abspielen</button>
+    <a href="https://github.com/VibeGenZero/DEMS/issues">Feedback auf GitHub <i class="bi up" aria-hidden="true"></i></a>
+  </div>
+  <small>DEMS ist ein unabhängiges Open-Source-Projekt und steht in keiner Verbindung zu Discord Inc.</small>
+</footer>
+<dialog id="preview" aria-label="Vergrößerte Ansicht"><button aria-label="Schließen"><i class="bi close" aria-hidden="true"></i></button><img alt=""></dialog>
+</body>
+</html>
